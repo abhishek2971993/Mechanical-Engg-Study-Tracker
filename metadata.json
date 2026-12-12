@@ -1,0 +1,6 @@
+{
+  "name": "MechPrep – Mechanical Engineering Preparation Planner",
+  "description": "Mobile-friendly PWA for GATE, ESE, SSC JE, RRB JE, and WBPSC Mechanical Engineering exam preparation with spaced repetition, MCQ analytics, and study planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
